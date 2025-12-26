@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Task Manager</title>
+  <link rel="stylesheet" href="sheet.css">
+</head>
+<body>
+
+  <h1 class="main-title">🗂 Task Manager</h1>
+
+  <div class="container">
+
+    <!-- CREATE TASK -->
+    <div class="panel create">
+      <h2>Create Task</h2>
+
+      <input type="text" id="title" placeholder="Task Title">
+      <textarea id="description" placeholder="Task Description"></textarea>
+
+      <button onclick="addTask()">Create</button>
+    </div>
+
+    <!-- PENDING TASKS -->
+    <div class="panel pending">
+      <h2>⏳ Pending Tasks</h2>
+      <ul id="pendingList"></ul>
+    </div>
+
+    <!-- COMPLETED TASKS -->
+    <div class="panel completed">
+      <h2>✅ Completed Tasks</h2>
+      <ul id="completedList"></ul>
+    </div>
+
+  </div>
+
+  <script src="action.js"></script>
+</body>
+</html>

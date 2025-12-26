@@ -1,0 +1,136 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: 'Segoe UI', sans-serif;
+}
+
+body {
+  min-height: 100vh;
+  background: linear-gradient(135deg, #0f2027, #203a43, #2c5364);
+  padding: 30px;
+}
+
+.main-title {
+  text-align: center;
+  color: white;
+  margin-bottom: 30px;
+  font-size: 2.5rem;
+}
+
+.container {
+  display: grid;
+  grid-template-columns: 1fr 1fr 1fr;
+  gap: 25px;
+}
+
+/* PANELS */
+.panel {
+  background: white;
+  padding: 20px;
+  border-radius: 14px;
+  box-shadow: 0 15px 35px rgba(0,0,0,0.4);
+  transition: transform 0.4s ease, box-shadow 0.4s ease;
+}
+
+.panel:hover {
+  transform: translateY(-8px);
+  box-shadow: 0 25px 60px rgba(0,0,0,0.6);
+}
+
+.panel h2 {
+  margin-bottom: 15px;
+  color: #203a43;
+}
+
+/* CREATE PANEL */
+.create input,
+.create textarea {
+  width: 100%;
+  padding: 10px;
+  margin-bottom: 10px;
+  border-radius: 8px;
+  border: 2px solid #ddd;
+}
+
+.create textarea {
+  resize: none;
+  height: 80px;
+}
+
+.create button {
+  width: 100%;
+  padding: 10px;
+  background: #203a43;
+  color: white;
+  border: none;
+  border-radius: 8px;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.create button:hover {
+  background: #0f2027;
+}
+
+/* TASK ITEMS */
+ul {
+  list-style: none;
+}
+
+li {
+  background: #f4f6f8;
+  padding: 12px;
+  border-radius: 10px;
+  margin-bottom: 10px;
+  transition: transform 0.3s;
+}
+
+li:hover {
+  transform: scale(1.03);
+}
+
+/* TASK CONTENT */
+.task-title {
+  font-weight: 700;
+}
+
+.task-desc {
+  font-size: 0.85rem;
+  color: #555;
+  margin: 5px 0;
+}
+
+.task-time {
+  font-size: 0.75rem;
+  color: #888;
+}
+
+/* ACTION BUTTONS */
+.actions {
+  margin-top: 8px;
+}
+
+.actions button {
+  margin-right: 6px;
+  padding: 6px 10px;
+  border: none;
+  border-radius: 6px;
+  font-size: 0.75rem;
+  cursor: pointer;
+}
+
+.done {
+  background: #2e7d32;
+  color: white;
+}
+
+.delete {
+  background: #c62828;
+  color: white;
+}
+
+/* COMPLETED STYLE */
+.completed li {
+  background: #e8f5e9;
+}
