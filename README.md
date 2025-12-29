@@ -45,4 +45,4 @@ This project allows users to create, manage, and track daily tasks efficiently w
 
 📱 Mobile-first optimization
    ```bash
-   git clone https://github.com/your-username/task-manager.git
+   git clone https://github.com/seenivasan-ui/task-manager.git
